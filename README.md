@@ -2,6 +2,10 @@
 
 A recruiter-facing, evidence-led developer portfolio. Every claim on the site links to a public source (repository, live site or a public-safe resume), and an "Ask the evidence" panel answers common recruiter questions from a curated, verified set of answers.
 
+🔗 **Live site: [rococo-sfogliatella-429312.netlify.app](https://rococo-sfogliatella-429312.netlify.app)**
+
+![Portfolio home page](docs/preview.jpg)
+
 ## Features
 
 - **Selected projects** with problem, contribution, stack, engineering considerations, outcome and evidence links.
